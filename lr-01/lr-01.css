@@ -1,5 +1,5 @@
 /* LR-01: grey studio light, black and white parts, one loud orange. Same look in light and dark mode. */
-.lr { --grey: #b9bbbe; --ink: #141414; --orange: #ff5a1c; background: var(--grey); color: var(--ink); font: 400 17px/1.55 Archivo, "Helvetica Neue", Arial, sans-serif; }
+.lr { --grey: #c4c5c4; --ink: #141414; --orange: #ff5a1c; background: var(--grey); color: var(--ink); font: 400 17px/1.55 Archivo, "Helvetica Neue", Arial, sans-serif; }
 .lr-wrap { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
 .lr h1, .lr h2 { font-weight: 800; font-stretch: 125%; line-height: 1; letter-spacing: -0.03em; margin: 0; }
 .lr h1 { font-size: clamp(64px, 11vw, 136px); white-space: nowrap; }
@@ -29,7 +29,9 @@
 .lr-chord dt { font-weight: 800; font-size: 21px; line-height: 1.2; }
 .lr-chord dd { margin: 4px 0 0; line-height: 1.4; }
 
-.lr-inside { background: #b3b6b9; padding: clamp(40px, 6vw, 72px) 0; }
+.lr-inside a { color: inherit; text-underline-offset: 3px; }
+.lr p.lr-case { margin-top: 20px; }
+.lr-inside { background: #c4c5c4; padding: clamp(40px, 6vw, 72px) 0; }
 .lr-inside__grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
 .lr ol { list-style: none; margin: 28px 0 0; padding: 0; }
 .lr ol li { padding: 14px 0; border-top: 1px solid #8d8d8d; }
