@@ -65,6 +65,9 @@
   background: var(--ink);
 }
 
+.ew-tv video { display: block; width: 100%; height: auto; }
+.ew-tv__note { margin: 22px 0 0; font-size: 14px; opacity: 0.85; }
+
 /* ---- Download ---- */
 .ew-download { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; margin: 8px 0 10px; }
 .ew-btn {
