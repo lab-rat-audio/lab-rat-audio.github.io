@@ -1,0 +1,52 @@
+/* LR-01: grey studio light, black and white parts, one loud orange. Same look in light and dark mode. */
+.lr { --grey: #c9c9c9; --ink: #141414; --orange: #ff5a1c; background: var(--grey); color: var(--ink); font: 400 17px/1.55 Archivo, "Helvetica Neue", Arial, sans-serif; }
+.lr-wrap { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+.lr h1, .lr h2 { font-weight: 800; font-stretch: 125%; line-height: 1; letter-spacing: -0.03em; margin: 0; }
+.lr h1 { font-size: clamp(64px, 11vw, 136px); white-space: nowrap; }
+.lr h2 { font-size: clamp(30px, 4.4vw, 48px); line-height: 1.05; text-wrap: balance; }
+.lr p { margin: 0; max-width: 56ch; }
+
+.lr-hero { overflow: hidden; }
+.lr-hero__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); align-items: center; }
+.lr-hero__text { position: relative; z-index: 1; padding: 48px 0; }
+.lr-hero h1 { margin-bottom: 24px; }
+.lr .lr-lede { font-size: 22px; line-height: 1.4; font-weight: 600; max-width: 26ch; }
+.lr .lr-note { margin-top: 20px; max-width: 42ch; }
+/* melt the render's own grey backdrop into the page */
+.lr-hero img, .lr-inside img {
+  width: 100%;
+  -webkit-mask: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent), linear-gradient(transparent, #000 10%, #000 90%, transparent);
+  -webkit-mask-composite: source-in;
+  mask: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent), linear-gradient(transparent, #000 10%, #000 90%, transparent);
+  mask-composite: intersect;
+}
+
+.lr-orange { background: var(--orange); padding: clamp(48px, 7vw, 88px) 0; }
+.lr-chord { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 40px 64px; }
+.lr-chord p { margin-top: 20px; }
+.lr-chord dl { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.lr-chord dl div { background: #fff; border-radius: 16px; padding: 18px 20px 20px; box-shadow: 0 5px 0 #d8d4d0; }
+.lr-chord dt { font-weight: 800; font-size: 21px; line-height: 1.2; }
+.lr-chord dd { margin: 4px 0 0; line-height: 1.4; }
+
+.lr-inside { background: #bdbdbd; padding: clamp(40px, 6vw, 72px) 0; }
+.lr-inside__grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+.lr ol { list-style: none; margin: 28px 0 0; padding: 0; }
+.lr ol li { padding: 14px 0; border-top: 1px solid #8d8d8d; }
+.lr ol b { display: block; font-weight: 600; font-size: 19px; }
+
+.lr-status { background: #fff; padding: clamp(48px, 7vw, 88px) 0; }
+.lr-status ul { list-style: none; margin: 32px 0; padding: 0; }
+.lr-status li { display: flex; justify-content: space-between; gap: 16px; padding: 16px 0; border-top: 1px solid #d5d5d5; font-size: 19px; color: #616161; }
+.lr-status li b { font-weight: 600; }
+.lr-status .is-done { color: var(--ink); }
+.lr-status .is-now { background: var(--orange); color: var(--ink); border: 0; border-radius: 12px; padding: 16px 20px; margin: 0 -20px; font-weight: 600; }
+.lr-status .is-now + li { border-top: 0; }
+.lr-status a { color: inherit; text-underline-offset: 3px; }
+
+@media (max-width: 760px) {
+  .lr-hero__grid, .lr-chord, .lr-inside__grid { grid-template-columns: minmax(0, 1fr); }
+  .lr-hero__text { padding: 40px 0 0; }
+  .lr-status .is-now { margin: 0 -8px; padding: 16px 8px; }
+}
+@media (max-width: 420px) { .lr-chord dl { grid-template-columns: minmax(0, 1fr); } }

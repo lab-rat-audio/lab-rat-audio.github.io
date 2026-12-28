@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LR-01 · Lab Rat Audio</title>
+  <meta name="description" content="LR-01: a handheld, see-through, open-source synth built around an ESP32-S3. Work in progress.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,400;100,600;125,800&family=Inter:wght@400;500&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/playground.css">
+  <link rel="stylesheet" href="lr-01.css">
+</head>
+<body class="lr">
+  <header class="pg-bar">
+    <div class="pg-bar__inner">
+      <a href="../">&larr; <span class="pg-wordmark">LAB RAT AUDIO</span></a>
+      <span class="pg-bar__muted">LR-01, being built</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="lr-hero">
+      <div class="lr-wrap lr-hero__grid">
+        <div class="lr-hero__text">
+          <h1>LR-01</h1>
+          <p class="lr-lede">A handheld synth with nothing to hide. Two clear plates, and everything that makes the
+            sound sitting in between.</p>
+          <p class="lr-note">It isn't finished and it isn't for sale. The electronics play on a breadboard, and the case
+            is next on the printer. This picture is a render.</p>
+        </div>
+        <img src="img/lr-01.jpg" width="900" height="1000" alt="Render of LR-01: two clear plates on brass standoffs, seven white keys on an orange base, an orange strum strip, four black knobs, an orange encoder, a small screen and a joystick">
+      </div>
+    </section>
+
+    <section class="lr-orange">
+      <div class="lr-wrap lr-chord">
+        <div>
+          <h2>First up: CHORD</h2>
+          <p>LR-01 is the box. What it plays is up to the firmware. CHORD, the first one, puts a whole chord under
+            each finger and gives it a warm, dusty sound. Load something else and it's a different instrument.</p>
+        </div>
+        <dl>
+          <div><dt>7 keys</dt><dd>One chord each, always in key</dd></div>
+          <div><dt>Joystick</dt><dd>Bends the chord into other colours</dd></div>
+          <div><dt>Strum strip</dt><dd>Run a finger across to pluck the notes</dd></div>
+          <div><dt>Tilt</dt><dd>Lean it for vibrato and brightness</dd></div>
+          <div><dt>4 knobs</dt><dd>Tone, life, room and volume</dd></div>
+          <div><dt>4 sounds</dt><dd>Dusty Tape, Felt, Glow Pad, Reed Organ</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="lr-inside">
+      <div class="lr-wrap lr-inside__grid">
+        <img src="img/layers.jpg" width="900" height="1000" loading="lazy" alt="Exploded view of LR-01, from the clear top plate down through the frames, circuit boards and battery to the clear bottom plate">
+        <div>
+          <h2>What's in the sandwich</h2>
+          <ol>
+            <li><b>Clear top plate</b> 84 x 170 mm, with the keys and knobs poking through</li>
+            <li><b>Upper frame</b> 3D printed, holds the screen, joystick and key boards</li>
+            <li><b>Battery</b> 2500 mAh, charged over USB-C</li>
+            <li><b>Lower frame</b> Carries the ESP32-S3, the audio converter and the tilt sensor</li>
+            <li><b>Clear bottom plate</b> Joined to the top by eight brass standoffs</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="lr-status">
+      <div class="lr-wrap">
+        <h2>Where it's at</h2>
+        <ul>
+          <li class="is-done"><b>Plays on a breadboard</b><span>Done</span></li>
+          <li class="is-done"><b>Runs on its own battery</b><span>Done</span></li>
+          <li class="is-now"><b>Printing the first case</b><span>Now</span></li>
+          <li><b>Everything soldered into the case</b><span>Next</span></li>
+          <li><b>Clear acrylic plates</b><span>Later</span></li>
+        </ul>
+        <p class="lr-open">LR-01 will be open source: firmware, case files and wiring. They'll be on
+          <a href="https://github.com/lab-rat-audio">our GitHub</a> soon.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pg-footer">
+    <div class="pg-footer__inner">
+      LR-01 · by <a href="../">Lab Rat Audio</a> · <a href="https://github.com/lab-rat-audio">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>
